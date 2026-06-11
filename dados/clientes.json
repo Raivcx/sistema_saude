@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "nome": "Ana Silva",
+        "telefone": "11999990001",
+        "prioridade": true,
+        "ativo": true
+    },
+    {
+        "id": 2,
+        "nome": "Bruno Souza",
+        "telefone": "11999990002",
+        "prioridade": false,
+        "ativo": true
+    },
+    {
+        "id": 3,
+        "nome": "Carla Lima",
+        "telefone": "11999990003",
+        "prioridade": false,
+        "ativo": false
+    }
+]

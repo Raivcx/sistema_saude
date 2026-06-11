@@ -1,0 +1,24 @@
+[
+    {
+        "id": 1,
+        "cliente_id": 1,
+        "atendente_id": 1,
+        "prioridade": true,
+        "status": "finalizado",
+        "data_abertura": "2026-06-01 09:00:00",
+        "data_inicio": "2026-06-01 09:05:00",
+        "data_finalizacao": "2026-06-01 09:25:00",
+        "duracao": 20
+    },
+    {
+        "id": 2,
+        "cliente_id": 2,
+        "atendente_id": 2,
+        "prioridade": false,
+        "status": "finalizado",
+        "data_abertura": "2026-06-02 10:00:00",
+        "data_inicio": "2026-06-02 10:10:00",
+        "data_finalizacao": "2026-06-02 10:40:00",
+        "duracao": 30
+    }
+]

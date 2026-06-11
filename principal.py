@@ -7,22 +7,29 @@ from codigo.utilidades import ler_float, ler_inteiro, ler_sim_nao
 
 
 def mostrar_menu():
-    print("\nSistema de Atendimento e Analise")
-    print("1. Cadastrar cliente")
-    print("2. Cadastrar atendente")
-    print("3. Abrir atendimento")
-    print("4. Chamar proximo atendimento")
-    print("5. Finalizar atendimento")
-    print("6. Ver historico por cliente")
-    print("7. Desfazer ultima finalizacao")
-    print("8. Remover clientes inativos")
-    print("9. Buscar cliente por ID")
-    print("10. Relatorio de tempo medio")
-    print("11. Top 5 clientes mais atendidos")
-    print("12. Filtrar atendimentos por data")
-    print("13. Exportar relatorio CSV")
-    print("14. Listar filas")
-    print("15. Sair")
+    linha = "=" * 46
+    print("\n" + linha)
+    print("        SISTEMA DE ATENDIMENTO E ANALISE")
+    print(linha)
+    print("Cadastros")
+    print(" 1 - Cadastrar cliente")
+    print(" 2 - Cadastrar atendente")
+    print("\nAtendimentos")
+    print(" 3 - Abrir atendimento")
+    print(" 4 - Chamar proximo atendimento")
+    print(" 5 - Finalizar atendimento")
+    print(" 6 - Ver historico por cliente")
+    print(" 7 - Desfazer ultima finalizacao")
+    print(" 8 - Remover clientes inativos")
+    print(" 9 - Buscar cliente por ID")
+    print("14 - Listar filas")
+    print("\nRelatorios")
+    print("10 - Relatorio de tempo medio")
+    print("11 - Top 5 clientes mais atendidos")
+    print("12 - Filtrar atendimentos por data")
+    print("13 - Exportar relatorio CSV")
+    print("\n15 - Sair")
+    print(linha)
 
 
 def cadastrar_cliente(cliente_service):
@@ -218,7 +225,7 @@ def main():
 
     while True:
         mostrar_menu()
-        opcao = input("Escolha uma opcao: ").strip()
+        opcao = input("Escolha uma opcao (1 a 15): ").strip()
 
         if opcao == "1":
             cadastrar_cliente(cliente_service)

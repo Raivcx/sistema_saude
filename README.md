@@ -2,6 +2,19 @@
 
 Projeto simples em Python para gerenciar atendimentos de uma clinica ou central de atendimento.
 
+## Criadores
+
+Rai Charles Ramos
+Ellen Leticia Correia
+Gabriela Dias
+Giovanna Borba
+João Arthur
+Matheus Reis
+Nathan Victor
+Samuel Lopes
+
+# UNASP - CENTRO ADVENTISTA DE SÃO PAULO
+
 ## Objetivo
 
 Cadastrar clientes e atendentes, controlar filas de atendimento, registrar historico, gerar relatorios e salvar os dados em arquivos locais.
